@@ -1,0 +1,60 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Skillnest",
+      "description": "Learning portal with notes + YouTube tutorials",
+      "category": "Web",
+      "image": "assets/img/skillnest.png",
+      "tech": ["MERN"],
+      "liveDemo": "#",
+      "code": "#",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "VnDairyFarm",
+      "description": "Dairy delivery system (auth, users)",
+      "category": "Web",
+      "image": "assets/img/vndairy.png",
+      "tech": ["MERN"],
+      "liveDemo": "#",
+      "code": "#",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "ReadSphere",
+      "description": "Books platform mini project",
+      "category": "Web",
+      "image": "assets/img/readsphere.png",
+      "tech": ["MERN"],
+      "liveDemo": "#",
+      "code": "#",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "ThermoTrans",
+      "description": "Web temperature converter",
+      "category": "Web",
+      "image": "assets/img/thermotrans.png",
+      "tech": ["HTML", "CSS", "JS"],
+      "liveDemo": "#",
+      "code": "#",
+      "featured": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "name": "All",
+      "count": 4
+    },
+    {
+      "id": "web",
+      "name": "Web",
+      "count": 4
+    }
+  ]
+} 
